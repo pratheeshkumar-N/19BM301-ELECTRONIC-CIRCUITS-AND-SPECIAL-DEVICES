@@ -1,4 +1,4 @@
-# Exp. No.: 3 – CHARACTERISTICS OF JFET
+<img width="870" height="592" alt="image" src="https://github.com/user-attachments/assets/742c94b7-9c10-4e3f-ab30-af710b3dd0dd" /># Exp. No.: 3 – CHARACTERISTICS OF JFET
 
 **Date:** 
 
@@ -80,7 +80,7 @@ V<sub>DS</sub> = 3V
 
 ## GRAPH (plotted from observed readings):
 
-![Uploading Exp_3_JFET_Annotated.png…]()
+<img width="3300" height="3600" alt="Exp_3_JFET_Annotated" src="https://github.com/user-attachments/assets/5d381512-06ad-4bbf-94a3-64a1f4268f95" />
 
 
 ## CALCULATION:
