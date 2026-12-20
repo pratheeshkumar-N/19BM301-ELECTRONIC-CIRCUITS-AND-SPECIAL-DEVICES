@@ -1,4 +1,4 @@
-<img width="870" height="592" alt="image" src="https://github.com/user-attachments/assets/742c94b7-9c10-4e3f-ab30-af710b3dd0dd" /># Exp. No.: 3 – CHARACTERISTICS OF JFET
+# Exp. No.: 3 – CHARACTERISTICS OF JFET
 
 **Date:** 
 
