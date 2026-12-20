@@ -93,7 +93,8 @@ $$\%\ \text{error} = \frac{f_{theo}-f_{prac}}{f_{theo}}\times100 = \frac{94.8-90
 
 ## GRAPH:
 
-<img width="2700" height="1800" alt="hartley_frequency" src="https://github.com/user-attachments/assets/3069f41f-d11f-49a0-b36d-9b922f47595b" />
+<img width="3300" height="2100" alt="Exp_5_Hartley_Annotated" src="https://github.com/user-attachments/assets/374105e4-f53c-443a-ac9b-ab7e06a1ac1c" />
+
 
 The frequency falls as L<sub>2</sub> increases, as \(f_o \propto 1/\sqrt{L_{eq}}\) predicts.
 
