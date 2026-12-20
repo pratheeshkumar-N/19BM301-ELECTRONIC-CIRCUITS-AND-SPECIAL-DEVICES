@@ -94,7 +94,8 @@ Where:
 
 ## Graph (plotted from observed readings)
 
-<img width="1200" height="825" alt="exp1_zener_vi" src="https://github.com/user-attachments/assets/1a0e0126-f157-4f53-8023-23a067174ce3" />
+<img width="3300" height="2100" alt="Exp_1_Zener_VI_Annotated" src="https://github.com/user-attachments/assets/e9ddfeb0-c18e-498b-a4fe-e6cff780969d" />
+
 
 
 ## Calculations
